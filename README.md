@@ -193,7 +193,7 @@ During the development of this project, I gained practical experience in:
 
 ### Video Analysis
 
-<img width="1920" height="876" alt="Screenshot 2026-12-25 195522" src="https://github.com/user-attachments/assets/32286f02-3acb-40da-bc2e-df499993cffa" />
+<img width="1920" height="873" alt="Screenshot 2026-12-25 224642" src="https://github.com/user-attachments/assets/c618c860-72e2-4ab2-807f-1818728c265b" />
 
 ### Speech Intelligence and Transcription
 
