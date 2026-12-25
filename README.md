@@ -186,19 +186,19 @@ During the development of this project, I gained practical experience in:
 
 ### MediaMind AI Dashboard
 
-![MediaMind AI Dashboard](C:\Pictures\Pictures\Screenshots\Screenshot 2026-12-25 195607.png)
+![MediaMind AI Dashboard]("C:\Pictures\Pictures\Screenshots\Screenshot 2026-12-25 195607.png")
 
 ### Video Analysis
 
-![Video Analysis](C:\Pictures\Pictures\Screenshots\Screenshot 2026-12-25 195522.png)
+![Video Analysis]("C:\Pictures\Pictures\Screenshots\Screenshot 2026-12-25 195522.png")
 
 ### Speech Intelligence and Transcription
 
-![Speech Intelligence](C:\Pictures\Pictures\Screenshots\Screenshot 2026-12-25 195503.png)
+![Speech Intelligence]("C:\Pictures\Pictures\Screenshots\Screenshot 2026-12-25 195503.png")
 
 ### Highlight Studio with Synchronized Subtitles
 
-![Highlight Studio](C:\Pictures\Pictures\Screenshots\Screenshot 2026-12-25 195443.png)
+![Highlight Studio]("C:\Pictures\Pictures\Screenshots\Screenshot 2026-12-25 195443.png")
 
 ---
 
