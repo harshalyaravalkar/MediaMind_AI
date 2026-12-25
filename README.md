@@ -186,19 +186,22 @@ During the development of this project, I gained practical experience in:
 
 ### MediaMind AI Dashboard
 
-![MediaMind AI Dashboard]("C:\Pictures\Pictures\Screenshots\Screenshot 2026-12-25 195607.png")
+<img width="1920" height="873" alt="Screenshot 2026-12-25 195607" src="https://github.com/user-attachments/assets/708679e4-b2f7-4d5c-abc0-bcc96dc95098" />
+
+<img width="1920" height="872" alt="Screenshot 2026-12-25 200150" src="https://github.com/user-attachments/assets/ff06d0fb-f895-4b6c-a478-4e3cd8638ecc" />
+
 
 ### Video Analysis
 
-![Video Analysis]("C:\Pictures\Pictures\Screenshots\Screenshot 2026-12-25 195522.png")
+<img width="1920" height="876" alt="Screenshot 2026-12-25 195522" src="https://github.com/user-attachments/assets/32286f02-3acb-40da-bc2e-df499993cffa" />
 
 ### Speech Intelligence and Transcription
 
-![Speech Intelligence]("C:\Pictures\Pictures\Screenshots\Screenshot 2026-12-25 195503.png")
+<img width="1920" height="867" alt="Screenshot 2026-12-25 195503" src="https://github.com/user-attachments/assets/bb6c2b4b-e24e-4b31-a279-6628434d7749" />
 
 ### Highlight Studio with Synchronized Subtitles
 
-![Highlight Studio]("C:\Pictures\Pictures\Screenshots\Screenshot 2026-12-25 195443.png")
+<img width="1920" height="871" alt="Screenshot 2026-12-25 195443" src="https://github.com/user-attachments/assets/e69ee4f1-5b37-4ef8-b763-3855b7e2fc46" />
 
 ---
 
